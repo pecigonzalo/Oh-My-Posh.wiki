@@ -1,1 +1,1 @@
-Themes are found at `~/themes`. 
+Themes are found under `~/themes`. 
