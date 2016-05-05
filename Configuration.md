@@ -1,5 +1,3 @@
-# Configuration
-
 Configuration parameters are found under
 ```
 $env:USERPROFILE\.powershellrc.ps1
