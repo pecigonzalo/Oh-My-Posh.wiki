@@ -1,0 +1,1 @@
+Plugins are found under `~/.oh-my-powershell/plugins`. 
