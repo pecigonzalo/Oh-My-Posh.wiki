@@ -1,1 +1,1 @@
-Themes are found under `~/themes`. 
+Themes are found under `~/.oh-my-powershell/themes`. 
