@@ -18,7 +18,7 @@ Now reload your Powershell profile:
 ```
 
 ## Alternative Installation (local installation):
-Download and extract or clone the repository into a folder e.g. ```C:\TEMP```
+Download and extract or clone the repository into a folder e.g. ```C:\TEMP```.
 Open a Powershell session and run
 ```
 cd C:\TEMP
